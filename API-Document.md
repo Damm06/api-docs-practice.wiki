@@ -1,1 +1,1 @@
-![API Document1](https://user-images.githubusercontent.com/61264510/185035843-e2ca4579-9bd6-46b2-b3ac-7f385d3a5d8b.png)
+![API Document_new](https://user-images.githubusercontent.com/61264510/185083339-4e3e73b0-4101-479e-9e76-d12795a7b8de.png)
