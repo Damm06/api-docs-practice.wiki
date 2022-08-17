@@ -1,0 +1,1 @@
+(![solo (1)](https://user-images.githubusercontent.com/61264510/185036057-0c72a937-c21b-4a91-a6cc-126dea227d11.jpg)
